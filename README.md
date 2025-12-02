@@ -1,2 +1,15 @@
-# My_First_GitHub_Project
-My_First_GitHub_Project
+#include <stdio.h>
+
+int main() {
+    int n, sum;
+
+    printf("Enter n: ");
+    scanf("%d", &n);
+
+    sum = n * (n + 1) / 2;
+
+    printf("Sum = %d\n", sum);
+
+    return 0;
+}
+
